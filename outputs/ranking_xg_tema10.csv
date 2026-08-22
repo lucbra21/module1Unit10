@@ -1,0 +1,10 @@
+jugador,equipo,posicion,shots,total_xg,penalties,minutes,xg_per_90
+Martín Vega,Pcfa Fc,DC,7,1.75,0,180.0,0.875
+Ramiro Gil,Unión Este,DC,3,1.21,1,90.0,1.21
+Álvaro Pino,Real Sur,DC,3,0.79,1,90.0,0.79
+Bruno Costa,Atlético Norte,DC,2,0.63,0,90.0,0.63
+Sergio Luna,Pcfa Fc,ED,5,0.41000000000000003,0,90.0,0.41000000000000003
+Iván Torres,Pcfa Fc,EI,5,0.36,0,90.0,0.36
+Diego Salas,Atlético Norte,EI,1,0.07,0,90.0,0.07
+Lucas Ríos,Pcfa Fc,MC,1,0.03,0,90.0,0.03
+Diego Marín,Pcfa Fc,LD,1,0.02,0,90.0,0.02
